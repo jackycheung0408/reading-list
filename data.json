@@ -1088,7 +1088,7 @@
    "level": "✅ 符合：Mid-Senior，4+ 年",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Customer Success Manager",
    "url": "https://www.linkedin.com/jobs/view/4493091941/",
    "why": "CSM 自己負責續約與擴充，對應 前公司 流失率 30%→12% 與 前公司 續約紀錄",
@@ -1103,7 +1103,7 @@
    "level": "✅ 符合（要 3 年以上，Mid-Senior；有 Enterprise Sales 路線）",
    "location": "香港",
    "pay": "預估 base （金額略）／月 ≈ （金額略）／年",
-   "status": "",
+   "status": "skip",
    "title": "Sales Manager（AI & Microsoft ERP/CRM）",
    "url": "https://www.linkedin.com/jobs/view/4493954859/",
    "why": "顧問式賣 AI＋ERP/CRM 方案、零售／通路產業加分，正對 目前公司 零售客戶、POS／ERP 整合與 CRM 遷移經驗；粵語母語",
@@ -1133,7 +1133,7 @@
    "level": "✅ 符合（要 7 年合作夥伴／BD／C-level 經驗）",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Top Partner Manager（Mandarin, English）",
    "url": "https://www.linkedin.com/jobs/view/4494023327/",
    "why": "經營大型策略夥伴、跨部門推動合作、AI 應用構想，對應 目前公司 技術主導大案＋自建 10 個 AI 工具；中英流利",
@@ -1148,7 +1148,7 @@
    "level": "✅ 符合（要 7 年以上方案銷售或 BD）",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "OEM Business Development Manager",
    "url": "https://www.linkedin.com/jobs/view/4494178579/",
    "why": "經營策略 OEM 大客戶、擬 business case 與 ROI、跨部門推動大案，對應 目前公司 技術主導 （金額略） 案子的提案與 SOW 能力",
@@ -1163,7 +1163,7 @@
    "level": "✅ 符合（要 5 年以上企業銷售／夥伴經營）",
    "location": "香港",
    "pay": "預估 base （金額略）／月 ≈ （金額略）／年",
-   "status": "",
+   "status": "skip",
    "title": "AI Sales Manager - BytePlus",
    "url": "https://www.linkedin.com/jobs/view/4494373973/",
    "why": "賣 AI／雲端方案給企業、偏好零售電商與 SaaS 夥伴經驗，對應 目前公司 零售品牌大案＋自建 10 個 AI 工具；粵語母語",
@@ -1178,7 +1178,7 @@
    "level": "✅ 符合：4+ 年 KAM",
    "location": "香港",
    "pay": "預估 （金額略）/月（約 （金額略）/年）",
-   "status": "",
+   "status": "skip",
    "title": "Key Account Manager (Enterprise Accounts)",
    "url": "https://www.linkedin.com/jobs/view/4494557189/",
    "why": "電商／支付平台商戶經營，明列要會用 Claude 等 AI 工具改善流程，你的 10 個 AI 工具很加分",
@@ -1193,7 +1193,7 @@
    "level": "✅ 符合：5–8 年 AM",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Senior Account Manager",
    "url": "https://www.linkedin.com/jobs/view/4494618287/",
    "why": "大型方案銷售、提案投標與 C-level 關係，SOW 與大案提案經驗可用",
@@ -1208,7 +1208,7 @@
    "level": "✅ 符合：8+ 年、第一線主管",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Senior Market Manager, Taiwan",
    "url": "https://www.linkedin.com/jobs/view/4494794254/",
    "why": "經營重點飯店夥伴、續約議約、數據驅動商業計畫，對應你的 key account 經營與 100% 續約",
@@ -1223,7 +1223,7 @@
    "level": "✅ 符合：Mid-Senior",
    "location": "台北",
    "pay": "預估 base （金額略）（接近底線）",
-   "status": "",
+   "status": "skip",
    "title": "Renewal Sales Representative",
    "url": "https://www.linkedin.com/jobs/view/4495048237/",
    "why": "背續約目標、管 renewal pipeline 與 forecast，和 前公司 100% 續約、擴充 25% 高度重疊",
@@ -1238,7 +1238,7 @@
    "level": "✅ 符合：Mid-Senior",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Specialized Account Executive",
    "url": "https://www.linkedin.com/jobs/view/4495051031/",
    "why": "SaaS 訂閱＋續約＋新客的混合型 AE，重視價值銷售與 ROI 提案，對應 discovery 與方案設計強項",
@@ -1268,7 +1268,7 @@
    "level": "✅ 符合：8+ 年銷售",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Named Accounts Manager (Commercial)",
    "url": "https://www.linkedin.com/jobs/view/4495503002/",
    "why": "既有客戶＋新客的區域經營、RFP 與 SOW，有提案與 SOW 經驗",
@@ -1283,25 +1283,40 @@
    "level": "✅ 符合：8+ 年，偏上緣",
    "location": "台北",
    "pay": "預估 base （金額略）",
-   "status": "",
+   "status": "skip",
    "title": "Account Executive - Public Sector",
    "url": "https://www.linkedin.com/jobs/view/4495826411/",
    "why": "多年期客戶計畫、帶虛擬團隊推雲端轉型，用到跨部門協作與方案設計能力",
    "workplace": "未註明",
    "id": "4495826411"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "date": "2026-12-03",
+   "fit": 55,
+   "gap": "要求逐年更高的 quota 達成紀錄（你的成交為 presales 主導、非自己背 quota）；需 2–3 年私有雲／AI 基礎架構產品銷售經驗；含開發新客",
+   "level": "✅ 符合（8–12 年進階銷售、Mid-Senior）",
+   "location": "台北",
+   "pay": "預估 base （金額略）",
+   "status": "",
+   "title": "Private Cloud AI Sales Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4496688877/",
+   "why": "賣 AI 軟體方案＋顧問式銷售、提案到簽約、跨 channel／GSI 合作，對應你 目前公司 大案技術主導與 10 個 AI 自動化工具經驗",
+   "workplace": "未註明",
+   "id": "4496688877"
   }
  ],
  "market": [
   {
    "have": "partial",
-   "mentions": 7,
+   "mentions": 8,
    "note": "淡江資管屬技術相關科系，可直接寫明；Canonical 會問高中與大學成績，準備一段「非頂尖學歷但靠 AI 自動化工具與成交成果證明學習力」的說法。",
    "skill": "技術相關學位／學業成績要求",
    "id": "academic-tech-degree"
   },
   {
    "have": "partial",
-   "mentions": 68,
+   "mentions": 75,
    "note": "你做過 10 個 Claude 自動化工具，這在業務裡很少見。AI 相關職缺可以主打這點。BytePlus 等 AI/MaaS 職缺要的是「賣 AI 產品的成交經驗」，面試時把自建 AI 工具連結到「理解客戶 AI 導入痛點」來講。",
    "skill": "AI 產品／AI 應用銷售",
    "id": "ai-selling"
@@ -1314,8 +1329,15 @@
    "id": "api-integration"
   },
   {
+   "have": "no",
+   "mentions": 1,
+   "note": "WildBrain 等娛樂授權公司要 5 年以上中國授權經驗。與你的軟體銷售主線距離遠，看到這類職缺可直接略過。",
+   "skill": "品牌／IP 授權合作經驗",
+   "id": "brand-licensing"
+  },
+  {
    "have": "partial",
-   "mentions": 174,
+   "mentions": 182,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1329,7 +1351,7 @@
   },
   {
    "have": "no",
-   "mentions": 140,
+   "mentions": 144,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
@@ -1343,14 +1365,14 @@
   },
   {
    "have": "partial",
-   "mentions": 89,
+   "mentions": 95,
    "note": "你懂 SaaS 和 API 整合，但不懂基礎架構。性價比最高的補法是考 AWS Certified Cloud Practitioner 或 Microsoft AZ-900（約 1 個月），履歷上就有證照可放；Microsoft CSAM 這類職缺會直接列 Azure 證照為加分。",
    "skill": "雲端／資料中心／IT 基礎架構知識",
    "id": "cloud-infra"
   },
   {
    "have": "partial",
-   "mentions": 77,
+   "mentions": 81,
    "note": "履歷有 CRM 遷移，但沒寫自己用 Salesforce 管 pipeline。若有用過，履歷技能欄補上；沒有的話，Trailhead 免費課程一週就能上手。Elsevier 等外商還會列 Clari、Gong 這類 forecast／通話分析工具，面試時能說出用途即可。",
    "skill": "Salesforce 等 CRM 工具實際操作",
    "id": "crm-salesforce"
@@ -1434,10 +1456,17 @@
   },
   {
    "have": "partial",
-   "mentions": 31,
+   "mentions": 35,
    "note": "Moka 香港等新進市場的 AE 會要你「自帶」在地企業客戶名單。你有 目前公司 的 20+ 品牌（含香港跨境案）和 前公司 的 DHL、YouBike 等關係，面試時整理一份「可以重新聯繫的決策者清單」（只列產業與職級，不洩漏機密），證明你帶得來人脈。",
    "skill": "既有在地客戶／夥伴人脈",
    "id": "local-network"
+  },
+  {
+   "have": "no",
+   "mentions": 1,
+   "note": "PSA BDP 這類貨代職缺要 freight forwarding 背景。你在 前公司 經營過 DHL 帳戶，只能算「懂物流客戶需求」，不算產業經驗；除非想轉物流業，否則不必補。",
+   "skill": "物流／貨運承攬（海空運、3PL）產業經驗",
+   "id": "logistics-freight"
   },
   {
    "have": "no",
@@ -1455,14 +1484,14 @@
   },
   {
    "have": "partial",
-   "mentions": 11,
+   "mentions": 13,
    "note": "你在 目前公司 做 OMO、會員 CRM 遷移，在 前公司 做 CRM SaaS，其實就是 MarTech／CX 範疇。投 Adobe、Meltwater 這類職缺時，履歷要直接用「MarTech／CX」這個詞包裝，並補一兩句 CDP、行銷自動化的基本概念。Tata Communications 這類 CPaaS／CCaaS（WhatsApp、LINE、簡訊全通路訊息）職缺也屬此類，可用 目前公司 會員推播與 OMO 導流案例切入。",
    "skill": "MarTech／CX 平台知識（Adobe Experience Cloud、媒體監測等）",
    "id": "martech-cx"
   },
   {
    "have": "partial",
-   "mentions": 247,
+   "mentions": 256,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1483,56 +1512,56 @@
   },
   {
    "have": "partial",
-   "mentions": 24,
+   "mentions": 26,
    "note": "Workday、Canonical、Meltwater、Checkout.com 都把專案管理列為必備或加分。你寫過 SOW、帶過 API／POS／ERP 整合案，可以在履歷寫成「主導 X 個導入專案從需求到上線」，但沒有正式 PM 證照或 P&L 經驗，不必硬投純導入交付職缺。",
    "skill": "專案管理／導入交付",
    "id": "project-management"
   },
   {
    "have": "no",
-   "mentions": 4,
+   "mentions": 7,
    "note": "Microsoft 公部門 AE、Motorola Solutions 都要求政府客戶與投標經驗。你沒有標案紀錄，可把 目前公司 寫 SOW、回需求規格的經驗說成「熟悉正式需求文件與提案流程」；若想投這類職缺，先讀懂台灣政府採購法的基本流程（公開招標、評選、共同供應契約）。",
    "skill": "政府／公部門銷售與標案經驗",
    "id": "public-sector"
   },
   {
    "have": "partial",
-   "mentions": 233,
+   "mentions": 245,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 108,
+   "mentions": 118,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
   },
   {
    "have": "partial",
-   "mentions": 2,
-   "note": "Diebold Nixdorf 要「零售科技顧問」，懂 POS、自助結帳與門市流程。你在 目前公司 做過 POS／ERP 串接與 OMO 門市方案，投零售科技硬體＋軟體公司時，把「幫品牌規劃門市到線上的系統整合」放第一段；硬體設備本身可先讀產品型錄補概念。",
+   "mentions": 4,
+   "note": "Diebold Nixdorf 要「零售科技顧問」，懂 POS、自助結帳與門市流程。你在 目前公司 做過 POS／ERP 串接與 OMO 門市方案，投零售科技硬體＋軟體公司時，把「幫品牌規劃門市到線上的系統整合」放第一段。阿里雲香港也開「零售與集團客戶」雲端 BD，零售產業知識是你投雲端職缺最好的切入點，但對方要 10 年以上＋香港 quota，要先補雲端基礎概念。",
    "skill": "零售科技／POS 與自助設備解決方案",
    "id": "retail-tech-pos"
   },
   {
    "have": "no",
-   "mentions": 12,
+   "mentions": 13,
    "note": "外商雲端／軟體公司常把 MEDDIC 當共同語言。花一個週末讀懂 MEDDICC，把 目前公司 一個 （金額略） 案子用 MEDDICC 框架重講一次，面試時直接用。",
    "skill": "銷售方法論（MEDDIC／Challenger／SPIN）",
    "id": "sales-methodology"
   },
   {
    "have": "partial",
-   "mentions": 1,
+   "mentions": 2,
    "note": "IQronix 這類 MSP／軟體外包職缺要能談 T&M 到固定價的合約與 SOW。你在 目前公司 寫過客戶簽核的 SOW 和人天報價，履歷可直接寫「主導 SOW 與報價結構談判」；缺的是多年期服務合約，面試前讀懂 MSP retainer 的計價方式即可。",
    "skill": "服務型合約結構（SOW、T&M、固定價、MSP 長約）",
    "id": "services-deal-structuring"
   },
   {
    "have": "yes",
-   "mentions": 165,
+   "mentions": 176,
    "note": "你的強項：70+ demo、30+ discovery、SOW 和方案設計。投遞時放在最前面。",
    "skill": "顧問式／方案銷售（discovery、提案）",
    "id": "solution-selling"
@@ -1560,22 +1589,22 @@
   },
   {
    "have": "yes",
-   "mentions": 35,
+   "mentions": 39,
    "note": "香港和大中華區職缺的加分項，你完全符合。",
    "skill": "中英粵三語",
    "id": "trilingual"
   },
   {
    "have": "no",
-   "mentions": 66,
+   "mentions": 70,
    "note": "台灣外商 IT 職缺常要求這些產業。你的優勢在零售／電商，建議優先鎖定零售、消費品牌客戶多的軟體公司，而不是硬補半導體。",
    "skill": "半導體／製造／金融產業知識",
    "id": "vertical-semi-mfg-fin"
   }
  ],
  "meta": {
-  "jds_read": 398,
+  "jds_read": 413,
   "since": "2026-10-12",
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
  }
 }
