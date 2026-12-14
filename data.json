@@ -1336,6 +1336,21 @@
    "id": "4498508140"
   },
   {
+   "fit": 60,
+   "title": "Sales Manager",
+   "company": "CRIF",
+   "location": "台北",
+   "workplace": "未註明",
+   "level": "✅ 符合（Mid-Senior，要 5 年以上顧問式 B2B 銷售）",
+   "pay": "預估 base （金額略）＋獎金（未註明；可能碰到底薪下限，面試先確認）",
+   "why": "從需求訪談、提案、demo、議價到簽約一手包辦，對應你 目前公司 技術主導 （金額略） 案子與 70+ 場 demo／年",
+   "gap": "成交紀錄是 presales 主導、非自己背 quota；客戶多為金融業，你沒有金融產業經驗；賣資料／信用風險方案是新領域",
+   "url": "https://www.linkedin.com/jobs/view/4499120098/",
+   "date": "2026-12-14",
+   "status": "",
+   "id": "4499120098"
+  },
+  {
    "company": "Google",
    "date": "2026-12-10",
    "fit": 62,
@@ -1364,6 +1379,36 @@
    "date": "2026-12-09",
    "status": "",
    "id": "4499893667"
+  },
+  {
+   "fit": 56,
+   "title": "Customer Success Manager（數位訂閱服務）",
+   "company": "Schneider Electric",
+   "location": "台北",
+   "workplace": "未註明",
+   "level": "✅ 符合（LinkedIn 標 Director，但內容是負責續約的資深 CSM）",
+   "pay": "預估 base （金額略）＋獎金（未註明）",
+   "why": "負責續約、降低流失、找加購與交叉銷售，對應你 前公司 100% 續約、25% 加購成長與 前公司 流失率從 30% 降到 12%",
+   "gap": "要懂高耗電產業、EcoStruxure／IoT 雲端；客戶是工廠與能源大戶，你沒有工業領域經驗（前公司 的 IoT 經驗可部分補）",
+   "url": "https://www.linkedin.com/jobs/view/4500678782/",
+   "date": "2026-12-14",
+   "status": "",
+   "id": "4500678782"
+  },
+  {
+   "fit": 58,
+   "title": "⭐ Senior Account Manager",
+   "company": "Nutanix",
+   "location": "台北",
+   "workplace": "Hybrid",
+   "level": "略偏高（JD 要 8–10 年科技業銷售，你約 9 年總年資、6.5 年 B2B 科技）",
+   "pay": "預估 base （金額略）＋佣金（未註明）",
+   "why": "經營既有客戶＋開發新部門，接近你要的新舊各半；與 SE 搭配做顧問式銷售、寫提案和 RFP，對應你的技術型銷售背景",
+   "gap": "透過通路夥伴銷售為主，你沒有通路經驗；要資料中心／儲存技術知識；要多年超額達成 quota，你的成交紀錄是 presales 主導",
+   "url": "https://www.linkedin.com/jobs/view/4500810697/",
+   "date": "2026-12-14",
+   "status": "",
+   "id": "4500810697"
   }
  ],
  "market": [
@@ -1376,7 +1421,7 @@
   },
   {
    "have": "partial",
-   "mentions": 90,
+   "mentions": 93,
    "note": "你做過 10 個 Claude 自動化工具，這在業務裡很少見。AI 相關職缺可以主打這點。BytePlus 等 AI/MaaS 職缺要的是「賣 AI 產品的成交經驗」，面試時把自建 AI 工具連結到「理解客戶 AI 導入痛點」來講。SAP 台北 BAIP（AI 與資料平台）解決方案業務明寫接受 presales 背景，是你從 presales 轉 AE 最順的入口之一。Google Cloud 台北 AI Sales Specialist 要你幫客戶找 AI 使用情境並帶產品團隊共創，準備 2 個「從客戶痛點到 AI 解法」的實例（例如你用 Claude 把提案時間從 2 小時降到 10 分鐘）。",
    "skill": "AI 產品／AI 應用銷售",
    "id": "ai-selling"
@@ -1411,7 +1456,7 @@
   },
   {
    "have": "no",
-   "mentions": 165,
+   "mentions": 167,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
@@ -1613,15 +1658,22 @@
    "id": "public-sector"
   },
   {
+   "skill": "QBR／客戶健康分數經營",
+   "mentions": 3,
    "have": "partial",
-   "mentions": 281,
+   "note": "CSM 與 AM 職缺會要求定期做 QBR、用健康分數預警流失。你在 前公司 把流失率從 30% 降到 12%，面試時補一個具體的 QBR 實例：看哪些指標、怎麼跟客戶高層對齊下一季目標。",
+   "id": "qbr-health-score"
+  },
+  {
+   "have": "partial",
+   "mentions": 286,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 141,
+   "mentions": 147,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
@@ -1684,15 +1736,15 @@
   },
   {
    "have": "no",
-   "mentions": 86,
+   "mentions": 89,
    "note": "台灣外商 IT 職缺常要求這些產業。你的優勢在零售／電商，建議優先鎖定零售、消費品牌客戶多的軟體公司，而不是硬補半導體。",
    "skill": "半導體／製造／金融產業知識",
    "id": "vertical-semi-mfg-fin"
   }
  ],
  "meta": {
-  "jds_read": 473,
+  "jds_read": 485,
   "since": "2026-10-12",
-  "updated": "2026-12-10"
+  "updated": "2026-12-14"
  }
 }
