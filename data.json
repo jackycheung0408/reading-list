@@ -1409,6 +1409,36 @@
    "date": "2026-12-14",
    "status": "",
    "id": "4500810697"
+  },
+  {
+   "company": "JFrog",
+   "date": "2026-12-15",
+   "fit": 56,
+   "gap": "純開發新客＋經銷商生態，你沒有自己背 quota 的開發紀錄（成交是 presales 主導）、沒有通路經驗；需懂 DevOps／資安與 FSI／高科技製造客戶。",
+   "level": "✅ 符合（Mid-Senior，要 5 年以上企業軟體銷售）",
+   "location": "台北",
+   "pay": "預估 base （金額略）＋佣金（未註明）",
+   "status": "",
+   "title": "Account Executive, Enterprise",
+   "url": "https://www.linkedin.com/jobs/view/4500950292/",
+   "why": "企業軟體／SaaS 全流程銷售，要能對技術與 C-level 講清技術策略，對應你的 API 整合背景與 目前公司 技術主導 （金額略） 案子；JD 也點名電商產業。",
+   "workplace": "未註明",
+   "id": "4500950292"
+  },
+  {
+   "company": "Google",
+   "date": "2026-12-15",
+   "fit": 52,
+   "gap": "賣的是廣告（Search／YouTube）不是軟體，需管理代理商、優化廣告 ROI，你沒有數位廣告經驗；之前曾略過同類 YouTube 職缺。",
+   "level": "✅ 符合（要 8 年廣告／顧問式銷售／BD 經驗，你約 9 年）",
+   "location": "台北",
+   "pay": "預估 base （金額略）＋獎金（未註明）",
+   "status": "",
+   "title": "⭐ Industry Manager, Export, Large Customer Sales",
+   "url": "https://www.linkedin.com/jobs/view/4501229658/",
+   "why": "目標清單公司；經營既有大型出口品牌客戶，加分條件明列電商經驗與高層關係經營，對應 目前公司 品牌客戶與 前公司 客戶擴張。",
+   "workplace": "未註明",
+   "id": "4501229658"
   }
  ],
  "market": [
@@ -1442,7 +1472,7 @@
   },
   {
    "have": "partial",
-   "mentions": 212,
+   "mentions": 216,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1456,7 +1486,7 @@
   },
   {
    "have": "no",
-   "mentions": 167,
+   "mentions": 170,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
@@ -1491,7 +1521,7 @@
   },
   {
    "have": "no",
-   "mentions": 38,
+   "mentions": 39,
    "note": "台灣外商軟體 AE 職缺很大一塊是資安（Zscaler、Akamai、Palo Alto、Check Point）。不必硬補，但若想打開這塊市場，可先讀 Zscaler／Cloudflare 的 Zero Trust 入門課程，面試能講出基本概念即可。Check Point 台北 CSM 這類資安原廠的客戶成功職缺還會要你協助客戶排除設定問題、列 CCSA／CISSP 為加分；投這類職缺前至少讀完一門防火牆／曝險管理入門課，面試時用 目前公司 協調研發解決客戶整合問題的案例補足。",
    "skill": "資安產品知識（Zero Trust、SASE、WAF）",
    "id": "cybersecurity"
@@ -1512,14 +1542,14 @@
   },
   {
    "have": "no",
-   "mentions": 45,
+   "mentions": 46,
    "note": "Uber、Yahoo、Google、Smartly 的廣告類職缺都要求數位廣告銷售背景。你可以從 目前公司 協助品牌做 OMO 會員經營與導流的經驗切入，但純廣告業務職缺不建議優先投。",
    "skill": "數位廣告／AdTech 銷售經驗",
    "id": "digital-ads"
   },
   {
    "have": "yes",
-   "mentions": 31,
+   "mentions": 33,
    "note": "Shopify、前公司 Pay、Checkout.com 都要懂電商生態、跨境和商戶痛點。你在 目前公司 做過 20+ 品牌電商和香港／日本跨境上線，投這類職缺時把「懂品牌電商營運＋跨境整合」放在第一段。",
    "skill": "電商／DTC 與跨境電商產業知識",
    "id": "ecommerce-dtc"
@@ -1624,7 +1654,7 @@
   },
   {
    "have": "partial",
-   "mentions": 290,
+   "mentions": 297,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1666,7 +1696,7 @@
   },
   {
    "have": "partial",
-   "mentions": 286,
+   "mentions": 291,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
@@ -1729,22 +1759,22 @@
   },
   {
    "have": "yes",
-   "mentions": 46,
+   "mentions": 54,
    "note": "香港和大中華區職缺的加分項，你完全符合。",
    "skill": "中英粵三語",
    "id": "trilingual"
   },
   {
    "have": "no",
-   "mentions": 89,
+   "mentions": 90,
    "note": "台灣外商 IT 職缺常要求這些產業。你的優勢在零售／電商，建議優先鎖定零售、消費品牌客戶多的軟體公司，而不是硬補半導體。",
    "skill": "半導體／製造／金融產業知識",
    "id": "vertical-semi-mfg-fin"
   }
  ],
  "meta": {
-  "jds_read": 485,
+  "jds_read": 495,
   "since": "2026-10-12",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  }
 }
