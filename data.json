@@ -1328,7 +1328,7 @@
    "level": "✅ 符合（Mid-Senior，要 4 年以上 CS／TAM）",
    "location": "台北",
    "pay": "預估 base （金額略）＋獎金約 10–15%，落在門檻邊緣，需面試確認",
-   "status": "",
+   "status": "skip",
    "title": "Customer Success Manager（Exposure Management）",
    "url": "https://www.linkedin.com/jobs/view/4498508140/",
    "why": "以色列資安軟體大廠台灣分公司；CSM 負責台灣區客戶導入、續約與擴充，對應你 前公司 100% 續約、25% 擴充與 前公司 降低流失率的成果",
@@ -1392,7 +1392,7 @@
    "gap": "要懂高耗電產業、EcoStruxure／IoT 雲端；客戶是工廠與能源大戶，你沒有工業領域經驗（前公司 的 IoT 經驗可部分補）",
    "url": "https://www.linkedin.com/jobs/view/4500678782/",
    "date": "2026-12-14",
-   "status": "",
+   "status": "skip",
    "id": "4500678782"
   },
   {
@@ -1407,7 +1407,7 @@
    "gap": "透過通路夥伴銷售為主，你沒有通路經驗；要資料中心／儲存技術知識；要多年超額達成 quota，你的成交紀錄是 presales 主導",
    "url": "https://www.linkedin.com/jobs/view/4500810697/",
    "date": "2026-12-14",
-   "status": "",
+   "status": "skip",
    "id": "4500810697"
   },
   {
@@ -1418,7 +1418,7 @@
    "level": "✅ 符合（Mid-Senior，要 5 年以上企業軟體銷售）",
    "location": "台北",
    "pay": "預估 base （金額略）＋佣金（未註明）",
-   "status": "",
+   "status": "skip",
    "title": "Account Executive, Enterprise",
    "url": "https://www.linkedin.com/jobs/view/4500950292/",
    "why": "企業軟體／SaaS 全流程銷售，要能對技術與 C-level 講清技術策略，對應你的 API 整合背景與 目前公司 技術主導 （金額略） 案子；JD 也點名電商產業。",
@@ -1433,19 +1433,49 @@
    "level": "✅ 符合（要 8 年廣告／顧問式銷售／BD 經驗，你約 9 年）",
    "location": "台北",
    "pay": "預估 base （金額略）＋獎金（未註明）",
-   "status": "",
+   "status": "skip",
    "title": "⭐ Industry Manager, Export, Large Customer Sales",
    "url": "https://www.linkedin.com/jobs/view/4501229658/",
    "why": "目標清單公司；經營既有大型出口品牌客戶，加分條件明列電商經驗與高層關係經營，對應 目前公司 品牌客戶與 前公司 客戶擴張。",
    "workplace": "未註明",
    "id": "4501229658"
+  },
+  {
+   "location": "台北",
+   "workplace": "未註明",
+   "url": "https://www.linkedin.com/jobs/view/4501432854/",
+   "date": "2026-12-16",
+   "status": "",
+   "fit": 53,
+   "company": "Coupang",
+   "why": "電商平台的策略合作談判、Joint Business Plan 與 QBR，跨產品／法務／營運推動落地，對應 目前公司 電商大案的跨部門協作與 前公司 大客戶經營",
+   "gap": "強烈偏好懂台灣支付與銀行生態，你沒有；沒有自己發起並簽下策略合作的紀錄（成交是 presales 主導）；不是賣軟體",
+   "level": "✅ 符合（Mid-Senior，要 7–10 年，需指導資淺同事）",
+   "pay": "預估 base （金額略）＋獎金／股票（未註明）",
+   "title": "Senior Manager, Strategic Partnerships",
+   "id": "4501432854"
+  },
+  {
+   "location": "台北",
+   "workplace": "未註明",
+   "url": "https://www.linkedin.com/jobs/view/4501464642/",
+   "date": "2026-12-16",
+   "status": "",
+   "fit": 65,
+   "company": "Trip.com Group",
+   "why": "賣企業差旅平台 Trip.Biz，一個人從需求訪談、方案設計、簽約管到導入、續約與擴充，對應 目前公司 的 discovery／方案設計與 前公司 100% 續約、25% 擴充",
+   "gap": "沒有企業差旅（TMC）或旅遊科技背景；台灣業務要從零建立、要靠在地夥伴；成交紀錄是 presales 主導、非自己背 quota",
+   "level": "✅ 符合（Mid-Senior，單人負責台灣的資深 IC；JD 未列年資）",
+   "pay": "預估 base （金額略）＋獎金（未註明；可能低於 （金額略） 底線，面試先確認）",
+   "title": "Sales Manager (Corporate Travel), Taiwan",
+   "id": "4501464642"
   }
  ],
  "market": [
   {
    "have": "partial",
    "mentions": 10,
-   "note": "淡江資管屬技術相關科系，可直接寫明；Canonical 會問高中與大學成績，準備一段「非頂尖學歷但靠 AI 自動化工具與成交成果證明學習力」的說法。",
+   "note": "本科資管系屬技術相關科系，可直接寫明；Canonical 會問高中與大學成績，準備一段「非頂尖學歷但靠 AI 自動化工具與成交成果證明學習力」的說法。",
    "skill": "技術相關學位／學業成績要求",
    "id": "academic-tech-degree"
   },
@@ -1472,7 +1502,7 @@
   },
   {
    "have": "partial",
-   "mentions": 216,
+   "mentions": 219,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1486,7 +1516,7 @@
   },
   {
    "have": "no",
-   "mentions": 170,
+   "mentions": 175,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
@@ -1500,7 +1530,7 @@
   },
   {
    "have": "partial",
-   "mentions": 110,
+   "mentions": 111,
    "note": "你懂 SaaS 和 API 整合，但不懂基礎架構。性價比最高的補法是考 AWS Certified Cloud Practitioner 或 Microsoft AZ-900（約 1 個月），履歷上就有證照可放；Microsoft CSAM 這類職缺會直接列 Azure 證照為加分。",
    "skill": "雲端／資料中心／IT 基礎架構知識",
    "id": "cloud-infra"
@@ -1514,21 +1544,21 @@
   },
   {
    "have": "partial",
-   "mentions": 92,
+   "mentions": 94,
    "note": "履歷有 CRM 遷移，但沒寫自己用 Salesforce 管 pipeline。若有用過，履歷技能欄補上；沒有的話，Trailhead 免費課程一週就能上手。Elsevier 等外商還會列 Clari、Gong 這類 forecast／通話分析工具，面試時能說出用途即可。",
    "skill": "Salesforce 等 CRM 工具實際操作",
    "id": "crm-salesforce"
   },
   {
    "have": "no",
-   "mentions": 39,
+   "mentions": 40,
    "note": "台灣外商軟體 AE 職缺很大一塊是資安（Zscaler、Akamai、Palo Alto、Check Point）。不必硬補，但若想打開這塊市場，可先讀 Zscaler／Cloudflare 的 Zero Trust 入門課程，面試能講出基本概念即可。Check Point 台北 CSM 這類資安原廠的客戶成功職缺還會要你協助客戶排除設定問題、列 CCSA／CISSP 為加分；投這類職缺前至少讀完一門防火牆／曝險管理入門課，面試時用 目前公司 協調研發解決客戶整合問題的案例補足。",
    "skill": "資安產品知識（Zero Trust、SASE、WAF）",
    "id": "cybersecurity"
   },
   {
    "have": "partial",
-   "mentions": 80,
+   "mentions": 85,
    "note": "你在 前公司 用數據找出交叉銷售機會，也用 Google Apps Script 做自動化，可以當作證據。面試前準備一個「用數據找到成長機會」的具體案例，講清楚用了哪些指標和工具。Coupang 等電商平台職缺會直接要求用 SQL／Dashboard 追指標，花一兩週學基本 SQL 查詢就能補上。",
    "skill": "數據分析與報表（Excel 樞紐、BI、成效分析）",
    "id": "data-analytics"
@@ -1542,14 +1572,14 @@
   },
   {
    "have": "no",
-   "mentions": 46,
+   "mentions": 49,
    "note": "Uber、Yahoo、Google、Smartly 的廣告類職缺都要求數位廣告銷售背景。你可以從 目前公司 協助品牌做 OMO 會員經營與導流的經驗切入，但純廣告業務職缺不建議優先投。",
    "skill": "數位廣告／AdTech 銷售經驗",
    "id": "digital-ads"
   },
   {
    "have": "yes",
-   "mentions": 33,
+   "mentions": 37,
    "note": "Shopify、前公司 Pay、Checkout.com 都要懂電商生態、跨境和商戶痛點。你在 目前公司 做過 20+ 品牌電商和香港／日本跨境上線，投這類職缺時把「懂品牌電商營運＋跨境整合」放在第一段。",
    "skill": "電商／DTC 與跨境電商產業知識",
    "id": "ecommerce-dtc"
@@ -1584,14 +1614,14 @@
   },
   {
    "have": "yes",
-   "mentions": 26,
+   "mentions": 28,
    "note": "ShopBack 直接把「用 ChatGPT／Cursor 等工具改善流程」列為必備條件，Shopify 也要求業務「讓 AI agent 和工具處理該做的事」，SAP 更把「會用 agentic AI 自動化日常工作並推動團隊採用」寫進所有職位的條件；Mercado Libre 的 TAM 甚至要求會用 LLM 開發工具與 MCP server 建立、測試 API 串接。你自建 10 個 Claude 工具、提案時間從 2 小時降到 10 分鐘、20 位同事採用，這是很強的證據，投遞時放在顯眼位置，面試可準備一個用 Claude 串 API 的實例。",
    "skill": "用生成式 AI 工具提升工作效率",
    "id": "genai-productivity"
   },
   {
    "have": "no",
-   "mentions": 2,
+   "mentions": 3,
    "note": "BIPO 這類 HR SaaS 職缺要懂薪資、EOR 與跨國聘僱合規。你可以把 目前公司 協助品牌跨境（香港、日本）上線的經驗，說成「懂台企出海時的系統與營運痛點」；面試前花一晚讀懂 EOR 與 PEO 的差別和台灣勞健保基本規則。",
    "skill": "HR Tech／薪資外包／EOR 產業知識",
    "id": "hr-tech-eor"
@@ -1619,7 +1649,7 @@
   },
   {
    "have": "partial",
-   "mentions": 44,
+   "mentions": 46,
    "note": "Moka 香港等新進市場的 AE 會要你「自帶」在地企業客戶名單。你有 目前公司 的 20+ 品牌（含香港跨境案）和 前公司 的 DHL、YouBike 等關係，面試時整理一份「可以重新聯繫的決策者清單」（只列產業與職級，不洩漏機密），證明你帶得來人脈。",
    "skill": "既有在地客戶／夥伴人脈",
    "id": "local-network"
@@ -1654,7 +1684,7 @@
   },
   {
    "have": "partial",
-   "mentions": 297,
+   "mentions": 305,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1668,14 +1698,21 @@
   },
   {
    "have": "no",
-   "mentions": 42,
+   "mentions": 43,
    "note": "Adyen、Airwallex、Worldpay 都偏好支付或 fintech 背景，且客戶多是跨境電商、零售。若 目前公司 有做過金流串接或跨境（香港、日本）收款相關案子，履歷可以寫成「電商金流整合」經驗來接這類職缺。",
    "skill": "支付／金流產業經驗",
    "id": "payments-fintech"
   },
   {
+   "skill": "印刷／活動製作物與 POSM 採購經驗",
+   "mentions": 1,
+   "have": "no",
+   "note": "HH Global 這類行銷製作公司把 2 年以上印刷、活動或贈品採購列為必備，而且不是賣軟體。不建議補，看到這類 Account Manager 職缺直接略過。",
+   "id": "print-campaign-production"
+  },
+  {
    "have": "partial",
-   "mentions": 35,
+   "mentions": 40,
    "note": "Workday、Canonical、Meltwater、Checkout.com 都把專案管理列為必備或加分。你寫過 SOW、帶過 API／POS／ERP 整合案，可以在履歷寫成「主導 X 個導入專案從需求到上線」，但沒有正式 PM 證照或 P&L 經驗，不必硬投純導入交付職缺。",
    "skill": "專案管理／導入交付",
    "id": "project-management"
@@ -1689,21 +1726,21 @@
   },
   {
    "skill": "QBR／客戶健康分數經營",
-   "mentions": 3,
+   "mentions": 5,
    "have": "partial",
    "note": "CSM 與 AM 職缺會要求定期做 QBR、用健康分數預警流失。你在 前公司 把流失率從 30% 降到 12%，面試時補一個具體的 QBR 實例：看哪些指標、怎麼跟客戶高層對齊下一季目標。",
    "id": "qbr-health-score"
   },
   {
    "have": "partial",
-   "mentions": 291,
+   "mentions": 298,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 147,
+   "mentions": 148,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
@@ -1717,7 +1754,7 @@
   },
   {
    "have": "no",
-   "mentions": 15,
+   "mentions": 17,
    "note": "外商雲端／軟體公司常把 MEDDIC 當共同語言。花一個週末讀懂 MEDDICC，把 目前公司 一個 （金額略） 案子用 MEDDICC 框架重講一次，面試時直接用。",
    "skill": "銷售方法論（MEDDIC／Challenger／SPIN）",
    "id": "sales-methodology"
@@ -1731,14 +1768,14 @@
   },
   {
    "have": "yes",
-   "mentions": 205,
+   "mentions": 211,
    "note": "你的強項：70+ demo、30+ discovery、SOW 和方案設計。投遞時放在最前面。",
    "skill": "顧問式／方案銷售（discovery、提案）",
    "id": "solution-selling"
   },
   {
    "have": "partial",
-   "mentions": 37,
+   "mentions": 40,
    "note": "你在 前公司 帶過 2 位 AM，規模小。投 Manager/Lead 職缺時講清楚你怎麼設定目標、做 coaching、維持 95% SLA；Head/Director 級職缺先不追。",
    "skill": "帶領／建立業務團隊",
    "id": "team-leadership"
@@ -1751,15 +1788,22 @@
    "id": "telecom-ict"
   },
   {
+   "skill": "紡織供應鏈／永續認證（GRS、RCS）產業知識",
+   "mentions": 1,
    "have": "no",
-   "mentions": 12,
-   "note": "Agoda 的客戶經理職缺把飯店或線上旅遊（OTA）經驗列為加分，不是必備。你可以把 目前公司 幫品牌經營電商平台、規劃促銷檔期的經驗，說成「懂平台端怎麼幫供應商衝營收」；面試前花一晚了解飯店收益管理的基本概念（房價、可訂房量、通路占比）。",
+   "note": "Lectra 旗下 TextileGenesis 要 10 年以上紡織或認證機構經驗。與你的軟體銷售主線距離遠，不建議補，這類職缺直接略過。",
+   "id": "textile-traceability"
+  },
+  {
+   "have": "no",
+   "mentions": 14,
+   "note": "Agoda 的客戶經理職缺把飯店或線上旅遊（OTA）經驗列為加分，不是必備。你可以把 目前公司 幫品牌經營電商平台、規劃促銷檔期的經驗，說成「懂平台端怎麼幫供應商衝營收」；面試前花一晚了解飯店收益管理的基本概念（房價、可訂房量、通路占比）。Trip.com 的企業差旅（Trip.Biz）職缺則更像賣 SaaS：先讀懂差旅政策、簽核流程與線上訂票工具（OBT），再用你的 discovery、導入與續約經驗切入。",
    "skill": "旅遊／飯店／OTA 產業經驗",
    "id": "travel-ota"
   },
   {
    "have": "yes",
-   "mentions": 54,
+   "mentions": 59,
    "note": "香港和大中華區職缺的加分項，你完全符合。",
    "skill": "中英粵三語",
    "id": "trilingual"
@@ -1773,8 +1817,8 @@
   }
  ],
  "meta": {
-  "jds_read": 495,
+  "jds_read": 510,
   "since": "2026-10-12",
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  }
 }
