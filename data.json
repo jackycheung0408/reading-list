@@ -1501,6 +1501,21 @@
    "id": "4503594982"
   },
   {
+   "company": "SAP",
+   "date": "2026-12-25",
+   "fit": 52,
+   "gap": "要求深度熟悉 SAP AI 服務組合與企業 AI 導入顧問經驗；背影響營收而非自己的 quota，偏 presales",
+   "level": "✅ 符合：Mid-Senior",
+   "location": "台北",
+   "pay": "預估 base （金額略） + 獎金，高於下限",
+   "status": "",
+   "title": "Services Senior Account Executive - AI Expertise",
+   "url": "https://www.linkedin.com/jobs/view/4503879616/",
+   "why": "AI 服務 overlay 銷售，搭配 AE 跟大客戶談 AI 導入；你自建 10 個 AI 工具、做過大型案技術主導",
+   "workplace": "未註明",
+   "id": "4503879616"
+  },
+  {
    "company": "Shopify",
    "date": "2026-12-22",
    "fit": 70,
@@ -1514,6 +1529,21 @@
    "why": "電商 SaaS 既有商家擴充（方案升級、金流、POS、跨境），對應 目前公司 電商與 前公司 擴充經驗，中英粵三語都用得上",
    "workplace": "未註明",
    "id": "4504086632"
+  },
+  {
+   "company": "DXC Technology",
+   "date": "2026-12-25",
+   "fit": 58,
+   "gap": "重點客群是金融／保險／銀行，你沒有金融業經驗；成交紀錄是 presales 主導，不是自己背 quota",
+   "level": "✅ 符合：要求 7 年以上銷售、3 年同類職務",
+   "location": "新北",
+   "pay": "預估 base （金額略） + 獎金，接近下限",
+   "status": "",
+   "title": "IT解決方案銷售經理",
+   "url": "https://www.linkedin.com/jobs/view/4504952973/",
+   "why": "完整銷售週期、背營收目標，管既有客戶也開新客，賣 Data&AI／雲端轉型，和你的 SaaS 技術銷售經驗接得上",
+   "workplace": "未註明",
+   "id": "4504952973"
   },
   {
    "company": "ABB",
@@ -1541,8 +1571,8 @@
   },
   {
    "have": "partial",
-   "mentions": 106,
-   "note": "你做過 10 個 Claude 自動化工具，這在業務裡很少見。AI 相關職缺可以主打這點。BytePlus 等 AI/MaaS 職缺要的是「賣 AI 產品的成交經驗」，面試時把自建 AI 工具連結到「理解客戶 AI 導入痛點」來講。SAP 台北 BAIP（AI 與資料平台）解決方案業務明寫接受 presales 背景，是你從 presales 轉 AE 最順的入口之一。Google Cloud 台北 AI Sales Specialist 要你幫客戶找 AI 使用情境並帶產品團隊共創，準備 2 個「從客戶痛點到 AI 解法」的實例（例如你用 Claude 把提案時間從 2 小時降到 10 分鐘）。",
+   "mentions": 111,
+   "note": "你做過 10 個 Claude 自動化工具，這在業務裡很少見。AI 相關職缺可以主打這點。BytePlus 等 AI/MaaS 職缺要的是「賣 AI 產品的成交經驗」，面試時把自建 AI 工具連結到「理解客戶 AI 導入痛點」來講。SAP 台北 BAIP（AI 與資料平台）解決方案業務明寫接受 presales 背景，是你從 presales 轉 AE 最順的入口之一。Google Cloud 台北 AI Sales Specialist 要你幫客戶找 AI 使用情境並帶產品團隊共創，準備 2 個「從客戶痛點到 AI 解法」的實例（例如你用 Claude 把提案時間從 2 小時降到 10 分鐘）。SAP 另開「AI 服務 overlay」業務（台北／香港），要會評估客戶 AI 成熟度、畫 AI 導入路線圖；可把你在 目前公司 推動 20 位同事採用 Claude 工具的過程，整理成一份「AI 導入路線圖」範例帶去面試。",
    "skill": "AI 產品／AI 應用銷售",
    "id": "ai-selling"
   },
@@ -1555,21 +1585,21 @@
   },
   {
    "have": "no",
-   "mentions": 1,
+   "mentions": 2,
    "note": "Comply365 這類航空 SaaS 把航空或航空 IT 背景列為偏好，不是必備。面試前花一晚了解航空公司的營運手冊、安全管理（SMS）與機組訓練流程，並用你 目前公司 導入多品牌系統的經驗說明能快速學會新產業流程。",
    "skill": "航空／軌道運輸產業知識",
    "id": "aviation-transport"
   },
   {
    "have": "no",
-   "mentions": 1,
+   "mentions": 2,
    "note": "WildBrain 等娛樂授權公司要 5 年以上中國授權經驗。與你的軟體銷售主線距離遠，看到這類職缺可直接略過。",
    "skill": "品牌／IP 授權合作經驗",
    "id": "brand-licensing"
   },
   {
    "have": "partial",
-   "mentions": 250,
+   "mentions": 257,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1583,7 +1613,7 @@
   },
   {
    "have": "no",
-   "mentions": 199,
+   "mentions": 203,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。SAP 上海也開了「AI 夥伴管理」職位，要你教 SI 夥伴用 AI 價值銷售賣 SAP；可把你教 20 位同事用 Claude 工具的經驗，說成「賦能別人賣 AI」的證據。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
@@ -1597,28 +1627,28 @@
   },
   {
    "have": "partial",
-   "mentions": 122,
+   "mentions": 125,
    "note": "你懂 SaaS 和 API 整合，但不懂基礎架構。性價比最高的補法是考 AWS Certified Cloud Practitioner 或 Microsoft AZ-900（約 1 個月），履歷上就有證照可放；Microsoft CSAM 這類職缺會直接列 Azure 證照為加分。",
    "skill": "雲端／資料中心／IT 基礎架構知識",
    "id": "cloud-infra"
   },
   {
    "have": "no",
-   "mentions": 2,
+   "mentions": 4,
    "note": "SAP 上海／香港的 Solution Sales Expert 要 10–15 年管理顧問型背景，能和 McKinsey、Accenture 等顧問夥伴共同提案。你沒有顧問公司經歷，這類職缺先不追；但可把 目前公司 寫 SOW、算導入 ROI 的案子整理成一頁「量化商業案例」，面試大型軟體 AE 時用得上。",
    "skill": "管理顧問背景（價值導向商業案例、ROI 量化）",
    "id": "consulting-background"
   },
   {
    "have": "partial",
-   "mentions": 15,
+   "mentions": 19,
    "note": "前公司 續約與 目前公司 SOW 簽核都有談判經驗。面試時舉一個你主導價格或條款讓步、仍保住毛利的實例，講清楚你讓了什麼、換到什麼。",
    "skill": "合約談判與商務條款",
    "id": "contract-negotiation"
   },
   {
    "have": "partial",
-   "mentions": 105,
+   "mentions": 109,
    "note": "履歷有 CRM 遷移，但沒寫自己用 Salesforce 管 pipeline。若有用過，履歷技能欄補上；沒有的話，Trailhead 免費課程一週就能上手。Elsevier 等外商還會列 Clari、Gong 這類 forecast／通話分析工具，面試時能說出用途即可。",
    "skill": "Salesforce 等 CRM 工具實際操作",
    "id": "crm-salesforce"
@@ -1632,28 +1662,28 @@
   },
   {
    "have": "partial",
-   "mentions": 97,
+   "mentions": 99,
    "note": "你在 前公司 用數據找出交叉銷售機會，也用 Google Apps Script 做自動化，可以當作證據。面試前準備一個「用數據找到成長機會」的具體案例，講清楚用了哪些指標和工具。Coupang 等電商平台職缺會直接要求用 SQL／Dashboard 追指標，花一兩週學基本 SQL 查詢就能補上。",
    "skill": "數據分析與報表（Excel 樞紐、BI、成效分析）",
    "id": "data-analytics"
   },
   {
    "have": "partial",
-   "mentions": 5,
+   "mentions": 6,
    "note": "SAP BAIP 與 MongoDB 職缺要能講清楚資料平台、資料庫在 AI 應用中的角色。你有 API／ERP 整合與 CRM 資料搬遷經驗，可當橋樑；面試前花一晚讀懂 SAP Business Data Cloud 與向量資料庫的基本用途，並準備一個「資料串不起來導致專案卡關」的客戶案例。",
    "skill": "資料平台／資料庫產品知識（SAP BTP、資料雲、MongoDB）",
    "id": "data-platform"
   },
   {
    "have": "no",
-   "mentions": 55,
+   "mentions": 57,
    "note": "Uber、Yahoo、Google、Smartly 的廣告類職缺都要求數位廣告銷售背景。你可以從 目前公司 協助品牌做 OMO 會員經營與導流的經驗切入，但純廣告業務職缺不建議優先投。",
    "skill": "數位廣告／AdTech 銷售經驗",
    "id": "digital-ads"
   },
   {
    "have": "yes",
-   "mentions": 40,
+   "mentions": 42,
    "note": "Shopify、前公司 Pay、Checkout.com 都要懂電商生態、跨境和商戶痛點。你在 目前公司 做過 20+ 品牌電商和香港／日本跨境上線，投這類職缺時把「懂品牌電商營運＋跨境整合」放在第一段。",
    "skill": "電商／DTC 與跨境電商產業知識",
    "id": "ecommerce-dtc"
@@ -1688,7 +1718,7 @@
   },
   {
    "have": "yes",
-   "mentions": 31,
+   "mentions": 34,
    "note": "ShopBack 直接把「用 ChatGPT／Cursor 等工具改善流程」列為必備條件，Shopify 也要求業務「讓 AI agent 和工具處理該做的事」，SAP 更把「會用 agentic AI 自動化日常工作並推動團隊採用」寫進所有職位的條件；Mercado Libre 的 TAM 甚至要求會用 LLM 開發工具與 MCP server 建立、測試 API 串接。你自建 10 個 Claude 工具、提案時間從 2 小時降到 10 分鐘、20 位同事採用，這是很強的證據，投遞時放在顯眼位置，面試可準備一個用 Claude 串 API 的實例。",
    "skill": "用生成式 AI 工具提升工作效率",
    "id": "genai-productivity"
@@ -1702,7 +1732,7 @@
   },
   {
    "have": "no",
-   "mentions": 5,
+   "mentions": 6,
    "note": "ABB 與一家外商工業軟體公司（經 Adecco 招募）都要 5–10 年以上 SCADA／OT 或工業 B2B 銷售經驗，台灣這類職缺通常靠 SI 夥伴賣進工廠。與你的零售／電商強項距離遠，不建議硬補；看到要求 SCADA 年資的職缺可直接略過。例外是 ABB 台北這類「數位應用（資產績效管理、數據分析）業務」：賣的是軟體，可主打顧問式銷售與價值提案，面試前花一晚讀懂 APM（資產績效管理）與預測性維護的基本用途。",
    "skill": "工業自動化／OT／SCADA 軟體知識",
    "id": "industrial-ot"
@@ -1744,7 +1774,7 @@
   },
   {
    "have": "no",
-   "mentions": 1,
+   "mentions": 3,
    "note": "PSA BDP 這類貨代職缺要 freight forwarding 背景。你在 前公司 經營過 DHL 帳戶，只能算「懂物流客戶需求」，不算產業經驗；除非想轉物流業，否則不必補。",
    "skill": "物流／貨運承攬（海空運、3PL）產業經驗",
    "id": "logistics-freight"
@@ -1772,7 +1802,7 @@
   },
   {
    "have": "partial",
-   "mentions": 350,
+   "mentions": 359,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1786,7 +1816,7 @@
   },
   {
    "have": "no",
-   "mentions": 47,
+   "mentions": 48,
    "note": "Adyen、Airwallex、Worldpay 都偏好支付或 fintech 背景，且客戶多是跨境電商、零售。若 目前公司 有做過金流串接或跨境（香港、日本）收款相關案子，履歷可以寫成「電商金流整合」經驗來接這類職缺。",
    "skill": "支付／金流產業經驗",
    "id": "payments-fintech"
@@ -1800,7 +1830,7 @@
   },
   {
    "have": "partial",
-   "mentions": 46,
+   "mentions": 19,
    "note": "Workday、Canonical、Meltwater、Checkout.com 都把專案管理列為必備或加分。你寫過 SOW、帶過 API／POS／ERP 整合案，可以在履歷寫成「主導 X 個導入專案從需求到上線」，但沒有正式 PM 證照或 P&L 經驗，不必硬投純導入交付職缺。",
    "skill": "專案管理／導入交付",
    "id": "project-management"
@@ -1821,14 +1851,14 @@
   },
   {
    "have": "partial",
-   "mentions": 349,
+   "mentions": 361,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 176,
+   "mentions": 182,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
@@ -1856,7 +1886,7 @@
   },
   {
    "have": "yes",
-   "mentions": 248,
+   "mentions": 258,
    "note": "你的強項：70+ demo、30+ discovery、SOW 和方案設計。投遞時放在最前面。",
    "skill": "顧問式／方案銷售（discovery、提案）",
    "id": "solution-selling"
@@ -1891,22 +1921,22 @@
   },
   {
    "have": "yes",
-   "mentions": 70,
+   "mentions": 75,
    "note": "香港和大中華區職缺的加分項，你完全符合。",
    "skill": "中英粵三語",
    "id": "trilingual"
   },
   {
    "have": "no",
-   "mentions": 95,
+   "mentions": 97,
    "note": "台灣外商 IT 職缺常要求這些產業。你的優勢在零售／電商，建議優先鎖定零售、消費品牌客戶多的軟體公司，而不是硬補半導體。",
    "skill": "半導體／製造／金融產業知識",
    "id": "vertical-semi-mfg-fin"
   }
  ],
  "meta": {
-  "jds_read": 586,
+  "jds_read": 600,
   "since": "2026-10-12",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  }
 }
