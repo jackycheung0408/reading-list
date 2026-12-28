@@ -1559,6 +1559,21 @@
    "why": "賣工業軟體（資產績效管理、最佳化、數據分析），要複雜顧問式銷售與價值提案，對應你 目前公司 的 discovery、SOW 與方案設計。",
    "workplace": "未註明",
    "id": "4505138559"
+  },
+  {
+   "company": "ByteDance",
+   "date": "2026-12-28",
+   "fit": 68,
+   "gap": "要求管理年 ARR ≥ （金額略） 帳戶與導入專案經驗；你的成交紀錄是 presales 帶領、非自己背業績；香港屬例外地點。",
+   "level": "✅ 符合：Mid-Senior，要求 3 年以上 B2B SaaS 客戶成功經驗。",
+   "location": "香港",
+   "pay": "預估月薪 （金額略） × 13–15 個月，約 （金額略），高於底線。",
+   "status": "",
+   "title": "Customer Success Manager - Hong Kong - BytePlus（Lark）",
+   "url": "https://www.linkedin.com/jobs/view/4505531484/",
+   "why": "SaaS／AI 協作工具 CSM，負責續約與 upsell／cross-sell，正好結合 前公司 CSM 與 目前公司 企業數位轉型經驗，中英文都要。",
+   "workplace": "未註明",
+   "id": "4505531484"
   }
  ],
  "market": [
@@ -1571,7 +1586,7 @@
   },
   {
    "have": "partial",
-   "mentions": 111,
+   "mentions": 112,
    "note": "你做過 10 個 Claude 自動化工具，這在業務裡很少見。AI 相關職缺可以主打這點。BytePlus 等 AI/MaaS 職缺要的是「賣 AI 產品的成交經驗」，面試時把自建 AI 工具連結到「理解客戶 AI 導入痛點」來講。SAP 台北 BAIP（AI 與資料平台）解決方案業務明寫接受 presales 背景，是你從 presales 轉 AE 最順的入口之一。Google Cloud 台北 AI Sales Specialist 要你幫客戶找 AI 使用情境並帶產品團隊共創，準備 2 個「從客戶痛點到 AI 解法」的實例（例如你用 Claude 把提案時間從 2 小時降到 10 分鐘）。SAP 另開「AI 服務 overlay」業務（台北／香港），要會評估客戶 AI 成熟度、畫 AI 導入路線圖；可把你在 目前公司 推動 20 位同事採用 Claude 工具的過程，整理成一份「AI 導入路線圖」範例帶去面試。",
    "skill": "AI 產品／AI 應用銷售",
    "id": "ai-selling"
@@ -1599,7 +1614,7 @@
   },
   {
    "have": "partial",
-   "mentions": 257,
+   "mentions": 260,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1641,14 +1656,14 @@
   },
   {
    "have": "partial",
-   "mentions": 19,
+   "mentions": 21,
    "note": "前公司 續約與 目前公司 SOW 簽核都有談判經驗。面試時舉一個你主導價格或條款讓步、仍保住毛利的實例，講清楚你讓了什麼、換到什麼。",
    "skill": "合約談判與商務條款",
    "id": "contract-negotiation"
   },
   {
    "have": "partial",
-   "mentions": 109,
+   "mentions": 111,
    "note": "履歷有 CRM 遷移，但沒寫自己用 Salesforce 管 pipeline。若有用過，履歷技能欄補上；沒有的話，Trailhead 免費課程一週就能上手。Elsevier 等外商還會列 Clari、Gong 這類 forecast／通話分析工具，面試時能說出用途即可。",
    "skill": "Salesforce 等 CRM 工具實際操作",
    "id": "crm-salesforce"
@@ -1703,6 +1718,13 @@
    "id": "ee-test-measurement"
   },
   {
+   "have": "no",
+   "mentions": 1,
+   "note": "Siemens 智慧建築的永續業務要能估算冰水主機、ESCO 節能案的成本與投標，且要求工程或機電背景。賣的不是軟體，看到這類職缺直接略過即可。",
+   "skill": "建築節能／HVAC 工程背景",
+   "id": "energy-hvac"
+  },
+  {
    "have": "partial",
    "mentions": 12,
    "note": "你在 目前公司 做過 ERP／POS 串接與方案設計，懂技術面但沒賣過 ERP 本身。面試時把串接案講成「幫客戶評估 ERP 整合範圍與 ROI」，並先補 SAP 雲端（RISE）的基本產品概念。",
@@ -1725,8 +1747,8 @@
   },
   {
    "have": "no",
-   "mentions": 3,
-   "note": "BIPO 這類 HR SaaS 職缺要懂薪資、EOR 與跨國聘僱合規。你可以把 目前公司 協助品牌跨境（香港、日本）上線的經驗，說成「懂台企出海時的系統與營運痛點」；面試前花一晚讀懂 EOR 與 PEO 的差別和台灣勞健保基本規則。",
+   "mentions": 4,
+   "note": "BIPO、Deel 這類 HR SaaS 職缺要懂薪資、EOR 與跨國聘僱合規。你可以把 目前公司 協助品牌跨境（香港、日本）上線的經驗，說成「懂企業出海時的系統與營運痛點」；面試前花一晚讀懂 EOR 與 PEO 的差別和台灣勞健保基本規則。Deel 香港 SMB AE 偏高量外撥，對你來說契合度不高，看到 Mid-Market／Enterprise 職級再優先投。",
    "skill": "HR Tech／薪資外包／EOR 產業知識",
    "id": "hr-tech-eor"
   },
@@ -1760,7 +1782,7 @@
   },
   {
    "have": "no",
-   "mentions": 5,
+   "mentions": 6,
    "note": "Medidata 這類生技製藥 SaaS 偏好有藥廠／CRO 客戶經驗的人。除非特別想轉這個產業，否則不建議花時間補，優先投零售科技、MarTech 類職缺。",
    "skill": "生技製藥／臨床試驗產業知識",
    "id": "life-sciences"
@@ -1787,6 +1809,13 @@
    "id": "maritime-shipping"
   },
   {
+   "have": "no",
+   "mentions": 1,
+   "note": "凱度等市調公司的「客戶成功」其實是研究專案交付，要能設計抽樣與研究方法。與營收型 CSM 不同，不建議補，看到這類職缺直接略過。",
+   "skill": "市場研究方法論（抽樣、量化／質化研究設計）",
+   "id": "market-research-methodology"
+  },
+  {
    "have": "partial",
    "mentions": 6,
    "note": "Coupang、ShopBack 這類平台招商職缺要懂平台推薦演算法、促銷檔期和定價。你熟悉品牌官網／OMO 端，但沒有平台端經驗；面試時可講你如何幫品牌規劃檔期和會員導流，補上「站在品牌端看平台」的觀點。",
@@ -1802,7 +1831,7 @@
   },
   {
    "have": "partial",
-   "mentions": 359,
+   "mentions": 365,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1816,7 +1845,7 @@
   },
   {
    "have": "no",
-   "mentions": 48,
+   "mentions": 49,
    "note": "Adyen、Airwallex、Worldpay 都偏好支付或 fintech 背景，且客戶多是跨境電商、零售。若 目前公司 有做過金流串接或跨境（香港、日本）收款相關案子，履歷可以寫成「電商金流整合」經驗來接這類職缺。",
    "skill": "支付／金流產業經驗",
    "id": "payments-fintech"
@@ -1830,7 +1859,7 @@
   },
   {
    "have": "partial",
-   "mentions": 19,
+   "mentions": 21,
    "note": "Workday、Canonical、Meltwater、Checkout.com 都把專案管理列為必備或加分。你寫過 SOW、帶過 API／POS／ERP 整合案，可以在履歷寫成「主導 X 個導入專案從需求到上線」，但沒有正式 PM 證照或 P&L 經驗，不必硬投純導入交付職缺。",
    "skill": "專案管理／導入交付",
    "id": "project-management"
@@ -1844,21 +1873,21 @@
   },
   {
    "have": "partial",
-   "mentions": 5,
+   "mentions": 6,
    "note": "CSM 與 AM 職缺會要求定期做 QBR、用健康分數預警流失。你在 前公司 把流失率從 30% 降到 12%，面試時補一個具體的 QBR 實例：看哪些指標、怎麼跟客戶高層對齊下一季目標。",
    "skill": "QBR／客戶健康分數經營",
    "id": "qbr-health-score"
   },
   {
    "have": "partial",
-   "mentions": 361,
+   "mentions": 367,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 182,
+   "mentions": 187,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
@@ -1872,7 +1901,7 @@
   },
   {
    "have": "no",
-   "mentions": 19,
+   "mentions": 20,
    "note": "外商雲端／軟體公司常把 MEDDIC 當共同語言。花一個週末讀懂 MEDDICC，把 目前公司 一個 （金額略） 案子用 MEDDICC 框架重講一次，面試時直接用。",
    "skill": "銷售方法論（MEDDIC／Challenger／SPIN）",
    "id": "sales-methodology"
@@ -1886,7 +1915,7 @@
   },
   {
    "have": "yes",
-   "mentions": 258,
+   "mentions": 263,
    "note": "你的強項：70+ demo、30+ discovery、SOW 和方案設計。投遞時放在最前面。",
    "skill": "顧問式／方案銷售（discovery、提案）",
    "id": "solution-selling"
@@ -1928,15 +1957,15 @@
   },
   {
    "have": "no",
-   "mentions": 97,
+   "mentions": 98,
    "note": "台灣外商 IT 職缺常要求這些產業。你的優勢在零售／電商，建議優先鎖定零售、消費品牌客戶多的軟體公司，而不是硬補半導體。",
    "skill": "半導體／製造／金融產業知識",
    "id": "vertical-semi-mfg-fin"
   }
  ],
  "meta": {
-  "jds_read": 600,
+  "jds_read": 610,
   "since": "2026-10-12",
-  "updated": "2026-12-25"
+  "updated": "2026-12-28"
  }
 }
