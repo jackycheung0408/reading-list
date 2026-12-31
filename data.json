@@ -1604,12 +1604,27 @@
    "why": "賣零售業 IT 整合（全通路電商、POS／智慧門市、ERP／OMS、CDP、會員行銷），幾乎就是你在 目前公司 做的 OMO 方案範圍",
    "workplace": "未註明",
    "id": "4507023966"
+  },
+  {
+   "company": "Nutanix",
+   "date": "2026-12-31",
+   "fit": 55,
+   "gap": "政府標案/RFP 與經銷通路經驗為零；HCI/資料中心技術要補；成交紀錄是 presales 主導，非自己背 quota",
+   "level": "✅ 符合（要 8-10 年科技業務，你 9 年）",
+   "location": "台北",
+   "pay": "預估 base （金額略） + 佣金（外商雲端基礎架構 Senior AM）",
+   "status": "",
+   "title": "Senior Public Sector Account Manager",
+   "url": "https://www.linkedin.com/jobs/view/4507374241/",
+   "why": "外商軟體、既有客戶深耕加新拓混合、顧問式銷售與 SE 搭檔，和 目前公司 技術主導經驗相近",
+   "workplace": "未註明",
+   "id": "4507374241"
   }
  ],
  "market": [
   {
    "have": "partial",
-   "mentions": 10,
+   "mentions": 11,
    "note": "本科資管屬技術相關科系，可直接寫明；Canonical 會問高中與大學成績，準備一段「非頂尖學歷但靠 AI 自動化工具與成交成果證明學習力」的說法。",
    "skill": "技術相關學位／學業成績要求",
    "id": "academic-tech-degree"
@@ -1644,7 +1659,7 @@
   },
   {
    "have": "partial",
-   "mentions": 268,
+   "mentions": 273,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1658,14 +1673,14 @@
   },
   {
    "have": "no",
-   "mentions": 207,
+   "mentions": 211,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。SAP 上海也開了「AI 夥伴管理」職位，要你教 SI 夥伴用 AI 價值銷售賣 SAP；可把你教 20 位同事用 Claude 工具的經驗，說成「賦能別人賣 AI」的證據。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
   },
   {
    "have": "partial",
-   "mentions": 1,
+   "mentions": 2,
    "note": "DXC 香港的 Data & AI 業務要懂中國企業出海時的合規、在地化與基礎架構問題。你在 目前公司 幫品牌做過香港、日本跨境上線，可說成「懂企業跨境上線的系統與營運痛點」；但你的經驗是台灣品牌往外，不是中國企業，面試時要講清楚可轉移的部分。",
    "skill": "中國企業出海的 IT 需求（合規、在地化、跨境基礎架構）",
    "id": "china-going-global"
@@ -1679,7 +1694,7 @@
   },
   {
    "have": "partial",
-   "mentions": 131,
+   "mentions": 133,
    "note": "你懂 SaaS 和 API 整合，但不懂基礎架構。性價比最高的補法是考 AWS Certified Cloud Practitioner 或 Microsoft AZ-900（約 1 個月），履歷上就有證照可放；Microsoft CSAM 這類職缺會直接列 Azure 證照為加分。",
    "skill": "雲端／資料中心／IT 基礎架構知識",
    "id": "cloud-infra"
@@ -1693,14 +1708,14 @@
   },
   {
    "have": "partial",
-   "mentions": 25,
+   "mentions": 28,
    "note": "前公司 續約與 目前公司 SOW 簽核都有談判經驗。面試時舉一個你主導價格或條款讓步、仍保住毛利的實例，講清楚你讓了什麼、換到什麼。",
    "skill": "合約談判與商務條款",
    "id": "contract-negotiation"
   },
   {
    "have": "partial",
-   "mentions": 116,
+   "mentions": 118,
    "note": "履歷有 CRM 遷移，但沒寫自己用 Salesforce 管 pipeline。若有用過，履歷技能欄補上；沒有的話，Trailhead 免費課程一週就能上手。Elsevier 等外商還會列 Clari、Gong 這類 forecast／通話分析工具，面試時能說出用途即可。",
    "skill": "Salesforce 等 CRM 工具實際操作",
    "id": "crm-salesforce"
@@ -1721,7 +1736,7 @@
   },
   {
    "have": "partial",
-   "mentions": 8,
+   "mentions": 9,
    "note": "SAP BAIP 與 MongoDB 職缺要能講清楚資料平台、資料庫在 AI 應用中的角色。你有 API／ERP 整合與 CRM 資料搬遷經驗，可當橋樑；面試前花一晚讀懂 SAP Business Data Cloud 與向量資料庫的基本用途，並準備一個「資料串不起來導致專案卡關」的客戶案例。",
    "skill": "資料平台／資料庫產品知識（SAP BTP、資料雲、MongoDB）",
    "id": "data-platform"
@@ -1735,7 +1750,7 @@
   },
   {
    "have": "yes",
-   "mentions": 45,
+   "mentions": 46,
    "note": "Shopify、前公司 Pay、Checkout.com 都要懂電商生態、跨境和商戶痛點。你在 目前公司 做過 20+ 品牌電商和香港／日本跨境上線，投這類職缺時把「懂品牌電商營運＋跨境整合」放在第一段。",
    "skill": "電商／DTC 與跨境電商產業知識",
    "id": "ecommerce-dtc"
@@ -1756,7 +1771,7 @@
   },
   {
    "have": "no",
-   "mentions": 1,
+   "mentions": 2,
    "note": "Siemens 智慧建築的永續業務要能估算冰水主機、ESCO 節能案的成本與投標，且要求工程或機電背景。賣的不是軟體，看到這類職缺直接略過即可。",
    "skill": "建築節能／HVAC 工程背景",
    "id": "energy-hvac"
@@ -1868,7 +1883,7 @@
   },
   {
    "have": "partial",
-   "mentions": 375,
+   "mentions": 381,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1882,7 +1897,7 @@
   },
   {
    "have": "no",
-   "mentions": 26,
+   "mentions": 27,
    "note": "Adyen、Airwallex、Worldpay 都偏好支付或 fintech 背景，且客戶多是跨境電商、零售。若 目前公司 有做過金流串接或跨境（香港、日本）收款相關案子，履歷可以寫成「電商金流整合」經驗來接這類職缺。",
    "skill": "支付／金流產業經驗",
    "id": "payments-fintech"
@@ -1903,7 +1918,7 @@
   },
   {
    "have": "no",
-   "mentions": 15,
+   "mentions": 16,
    "note": "Microsoft 公部門 AE、Motorola Solutions 都要求政府客戶與投標經驗。你沒有標案紀錄，可把 目前公司 寫 SOW、回需求規格的經驗說成「熟悉正式需求文件與提案流程」；若想投這類職缺，先讀懂台灣政府採購法的基本流程（公開招標、評選、共同供應契約）。",
    "skill": "政府／公部門銷售與標案經驗",
    "id": "public-sector"
@@ -1917,14 +1932,14 @@
   },
   {
    "have": "partial",
-   "mentions": 381,
+   "mentions": 388,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 193,
+   "mentions": 197,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
@@ -1952,7 +1967,7 @@
   },
   {
    "have": "yes",
-   "mentions": 275,
+   "mentions": 281,
    "note": "你的強項：70+ demo、30+ discovery、SOW 和方案設計。投遞時放在最前面。",
    "skill": "顧問式／方案銷售（discovery、提案）",
    "id": "solution-selling"
@@ -1994,7 +2009,7 @@
   },
   {
    "have": "yes",
-   "mentions": 79,
+   "mentions": 83,
    "note": "香港和大中華區職缺的加分項，你完全符合。",
    "skill": "中英粵三語",
    "id": "trilingual"
@@ -2008,8 +2023,8 @@
   }
  ],
  "meta": {
-  "jds_read": 630,
+  "jds_read": 638,
   "since": "2026-10-12",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  }
 }
