@@ -1619,6 +1619,21 @@
    "why": "外商軟體、既有客戶深耕加新拓混合、顧問式銷售與 SE 搭檔，和 目前公司 技術主導經驗相近",
    "workplace": "未註明",
    "id": "4507374241"
+  },
+  {
+   "company": "Dun & Bradstreet",
+   "date": "2027-01-02",
+   "fit": 60,
+   "gap": "要達成業績目標紀錄，你的成交是 presales 主導、非自己背 quota；新客開發只算一半；產品偏信用風險資料，非零售／電商",
+   "level": "✅ 符合（要 6 年以上解決方案銷售，你 9 年）",
+   "location": "台北",
+   "pay": "預估 base （金額略） + 佣金，可能貼近或略低於 （金額略） 底線，先問薪資帶",
+   "status": "",
+   "title": "Enterprise Key Account Manager",
+   "url": "https://www.linkedin.com/jobs/view/4507968365/",
+   "why": "外商資料／分析產品，既有客戶深耕＋新客開發混合，要帳戶規劃、ROI 價值論述與 CXO 關係，接近你 目前公司 方案銷售與 前公司 擴充經驗",
+   "workplace": "未註明",
+   "id": "4507968365"
   }
  ],
  "market": [
@@ -1659,7 +1674,7 @@
   },
   {
    "have": "partial",
-   "mentions": 273,
+   "mentions": 275,
    "note": "準備一個你直接對品牌高層簡報或談判的例子（例如 （金額略） 等級的案子）。",
    "skill": "C-level／高層關係經營",
    "id": "c-level"
@@ -1673,7 +1688,7 @@
   },
   {
    "have": "no",
-   "mentions": 211,
+   "mentions": 212,
    "note": "外商科技公司在台灣多半透過 SI／經銷商賣。建議了解 AWS／Microsoft 的 partner 計畫和 co-sell 模式；目前公司 若有跟 SI 或 POS／ERP 廠商合作的案子，可以整理成合作夥伴經驗。Siemens 的續約業務甚至全部透過通路夥伴完成，要會「教夥伴怎麼談續約」，面試可用你帶 2 位 AM 做 coaching 的經驗來類比。SAP 上海也開了「AI 夥伴管理」職位，要你教 SI 夥伴用 AI 價值銷售賣 SAP；可把你教 20 位同事用 Claude 工具的經驗，說成「賦能別人賣 AI」的證據。",
    "skill": "通路／生態系合作（SI、ISV、經銷商、co-sell）",
    "id": "channel-partner"
@@ -1701,14 +1716,14 @@
   },
   {
    "have": "no",
-   "mentions": 4,
+   "mentions": 5,
    "note": "SAP 上海／香港的 Solution Sales Expert 要 10–15 年管理顧問型背景，能和 McKinsey、Accenture 等顧問夥伴共同提案。你沒有顧問公司經歷，這類職缺先不追；但可把 目前公司 寫 SOW、算導入 ROI 的案子整理成一頁「量化商業案例」，面試大型軟體 AE 時用得上。",
    "skill": "管理顧問背景（價值導向商業案例、ROI 量化）",
    "id": "consulting-background"
   },
   {
    "have": "partial",
-   "mentions": 28,
+   "mentions": 31,
    "note": "前公司 續約與 目前公司 SOW 簽核都有談判經驗。面試時舉一個你主導價格或條款讓步、仍保住毛利的實例，講清楚你讓了什麼、換到什麼。",
    "skill": "合約談判與商務條款",
    "id": "contract-negotiation"
@@ -1729,7 +1744,7 @@
   },
   {
    "have": "partial",
-   "mentions": 106,
+   "mentions": 107,
    "note": "你在 前公司 用數據找出交叉銷售機會，也用 Google Apps Script 做自動化，可以當作證據。面試前準備一個「用數據找到成長機會」的具體案例，講清楚用了哪些指標和工具。Coupang 等電商平台職缺會直接要求用 SQL／Dashboard 追指標，花一兩週學基本 SQL 查詢就能補上。",
    "skill": "數據分析與報表（Excel 樞紐、BI、成效分析）",
    "id": "data-analytics"
@@ -1743,14 +1758,14 @@
   },
   {
    "have": "no",
-   "mentions": 60,
+   "mentions": 61,
    "note": "Uber、Yahoo、Google、Smartly 的廣告類職缺都要求數位廣告銷售背景。你可以從 目前公司 協助品牌做 OMO 會員經營與導流的經驗切入，但純廣告業務職缺不建議優先投。",
    "skill": "數位廣告／AdTech 銷售經驗",
    "id": "digital-ads"
   },
   {
    "have": "yes",
-   "mentions": 46,
+   "mentions": 48,
    "note": "Shopify、前公司 Pay、Checkout.com 都要懂電商生態、跨境和商戶痛點。你在 目前公司 做過 20+ 品牌電商和香港／日本跨境上線，投這類職缺時把「懂品牌電商營運＋跨境整合」放在第一段。",
    "skill": "電商／DTC 與跨境電商產業知識",
    "id": "ecommerce-dtc"
@@ -1792,7 +1807,7 @@
   },
   {
    "have": "yes",
-   "mentions": 36,
+   "mentions": 37,
    "note": "ShopBack 直接把「用 ChatGPT／Cursor 等工具改善流程」列為必備條件，Shopify 也要求業務「讓 AI agent 和工具處理該做的事」，SAP 更把「會用 agentic AI 自動化日常工作並推動團隊採用」寫進所有職位的條件；Mercado Libre 的 TAM 甚至要求會用 LLM 開發工具與 MCP server 建立、測試 API 串接。你自建 10 個 Claude 工具、提案時間從 2 小時降到 10 分鐘、20 位同事採用，這是很強的證據，投遞時放在顯眼位置，面試可準備一個用 Claude 串 API 的實例。",
    "skill": "用生成式 AI 工具提升工作效率",
    "id": "genai-productivity"
@@ -1841,7 +1856,7 @@
   },
   {
    "have": "partial",
-   "mentions": 54,
+   "mentions": 22,
    "note": "Moka 香港等新進市場的 AE 會要你「自帶」在地企業客戶名單。你有 目前公司 的 20+ 品牌（含香港跨境案）和 前公司 的 DHL、YouBike 等關係，面試時整理一份「可以重新聯繫的決策者清單」（只列產業與職級，不洩漏機密），證明你帶得來人脈。",
    "skill": "既有在地客戶／夥伴人脈",
    "id": "local-network"
@@ -1869,7 +1884,7 @@
   },
   {
    "have": "partial",
-   "mentions": 4,
+   "mentions": 5,
    "note": "Coupang、ShopBack 這類平台招商職缺要懂平台推薦演算法、促銷檔期和定價。你熟悉品牌官網／OMO 端，但沒有平台端經驗；面試時可講你如何幫品牌規劃檔期和會員導流，補上「站在品牌端看平台」的觀點。",
    "skill": "電商平台營運（演算法、促銷、定價）",
    "id": "marketplace-ops"
@@ -1883,7 +1898,7 @@
   },
   {
    "have": "partial",
-   "mentions": 381,
+   "mentions": 384,
    "note": "幾乎每個 AE/BD 職缺都要求。你有成交實績，但多數是業務帶進來的案子。面試時準備 1–2 個「從零接觸到簽約」的故事（例如 前公司 的 B2B 轉換、前公司 直銷），並練習講 outbound cadence。",
    "skill": "開發新客戶（new logo／prospecting）",
    "id": "new-logo-hunting"
@@ -1897,7 +1912,7 @@
   },
   {
    "have": "no",
-   "mentions": 27,
+   "mentions": 28,
    "note": "Adyen、Airwallex、Worldpay 都偏好支付或 fintech 背景，且客戶多是跨境電商、零售。若 目前公司 有做過金流串接或跨境（香港、日本）收款相關案子，履歷可以寫成「電商金流整合」經驗來接這類職缺。",
    "skill": "支付／金流產業經驗",
    "id": "payments-fintech"
@@ -1932,14 +1947,14 @@
   },
   {
    "have": "partial",
-   "mentions": 388,
+   "mentions": 391,
    "note": "你有貢獻金額（（金額略））和續約率，但沒有「個人 quota 達成率」這種數字。面試前準備好 前公司 時期的個人目標達成數字。",
    "skill": "背業績、pipeline 管理與 forecast",
    "id": "quota-forecast"
   },
   {
    "have": "yes",
-   "mentions": 197,
+   "mentions": 198,
    "note": "CSM／AM 職缺（Illumio、Microsoft、Kpler、SAP）都要求你自己 forecast 續約、找擴充機會。你有 前公司 100% 續約、25% 擴充成長、前公司 流失率 30%→12% 的數字，投 CSM 職缺時把這三個數字放在履歷最前面。",
    "skill": "續約、擴充與 NRR 經營",
    "id": "renewal-expansion"
@@ -1967,14 +1982,14 @@
   },
   {
    "have": "yes",
-   "mentions": 281,
+   "mentions": 283,
    "note": "你的強項：70+ demo、30+ discovery、SOW 和方案設計。投遞時放在最前面。",
    "skill": "顧問式／方案銷售（discovery、提案）",
    "id": "solution-selling"
   },
   {
    "have": "partial",
-   "mentions": 52,
+   "mentions": 53,
    "note": "你在 前公司 帶過 2 位 AM，規模小。投 Manager/Lead 職缺時講清楚你怎麼設定目標、做 coaching、維持 95% SLA；Head/Director 級職缺先不追。",
    "skill": "帶領／建立業務團隊",
    "id": "team-leadership"
@@ -2009,7 +2024,7 @@
   },
   {
    "have": "yes",
-   "mentions": 83,
+   "mentions": 85,
    "note": "香港和大中華區職缺的加分項，你完全符合。",
    "skill": "中英粵三語",
    "id": "trilingual"
@@ -2023,8 +2038,8 @@
   }
  ],
  "meta": {
-  "jds_read": 638,
+  "jds_read": 642,
   "since": "2026-10-12",
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  }
 }
